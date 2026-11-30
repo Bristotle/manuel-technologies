@@ -213,6 +213,35 @@ export const POST_VISUALS: Record<string, PostVisual> = {
     },
   },
 
+  "template-vs-custom-website-design": {
+    after: "The hidden costs of each",
+    diagram: {
+      title: "How we decide a custom design",
+      caption: "The order the decisions are made in. A template skips the first two, which is why it is fast and why it may not fit.",
+      steps: [
+        { label: "Who it serves", detail: "The kinds of customer the site has to win, and what each one needs to see." },
+        { label: "Pages with a job", detail: "One page per need, each with the action a visitor should take next." },
+        { label: "Layout on a phone first", detail: "Designed at 360 pixels wide, then scaled up to desktop." },
+        { label: "Checked before launch", detail: "Core Web Vitals and text contrast measured, not assumed." },
+      ],
+    },
+  },
+
+  "shopify-vs-woocommerce-seo": {
+    after: "What actually ranks a store",
+    diagram: {
+      title: "How a product gets from your store into Google",
+      caption: "The same five steps on Shopify and WooCommerce. The platform changes who controls each one, not whether it is needed.",
+      steps: [
+        { label: "Listed in the sitemap", detail: "Both platforms generate one. Check it lists products, not filter and variant duplicates." },
+        { label: "Allowed by robots.txt", detail: "Shopify through a theme template, WooCommerce through WordPress or the server." },
+        { label: "One canonical address", detail: "Each product has a single URL that every link and the sitemap agree on." },
+        { label: "Structured data", detail: "Product markup so Google can show price and availability." },
+        { label: "Redirected when it moves", detail: "Every changed URL points to its new address, so rankings carry over." },
+      ],
+    },
+  },
+
   "secure-accessible-website-build-checklist": {
     after: "Ship a maintainable system",
     diagram: {

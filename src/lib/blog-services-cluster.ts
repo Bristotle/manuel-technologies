@@ -66,6 +66,14 @@ const SOURCES = {
   qualifyLinks: { label: "Google Search Central: qualify your outbound links", href: "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links" },
   howSearchWorks: { label: "Google Search Central: how Search works", href: "https://developers.google.com/search/docs/fundamentals/how-search-works" },
   businessProfile: { label: "Google Business Profile Help: add or claim your profile", href: "https://support.google.com/business/answer/7091" },
+  webVitals: { label: "web.dev: Web Vitals", href: "https://web.dev/articles/vitals" },
+  shopifySitemap: { label: "Shopify Help: find and submit your sitemap", href: "https://help.shopify.com/en/manual/promoting-marketing/seo/find-site-map" },
+  shopifyRobots: { label: "Shopify Help: editing robots.txt", href: "https://help.shopify.com/en/manual/promoting-marketing/seo/editing-robots-txt" },
+  shopifyRedirects: { label: "Shopify Help: URL redirects", href: "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect" },
+  shopifyPayments: { label: "Shopify Help: Shopify Payments supported countries", href: "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries" },
+  wooPermalinks: { label: "WooCommerce: permalinks", href: "https://woocommerce.com/document/permalinks/" },
+  wpSitemaps: { label: "Make WordPress Core: XML sitemaps in WordPress 5.5", href: "https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/" },
+  productData: { label: "Google Search Central: Product structured data", href: "https://developers.google.com/search/docs/appearance/structured-data/product" },
 };
 
 export const SERVICES_CLUSTER_POSTS: BlogPost[] = [
@@ -922,6 +930,233 @@ export const SERVICES_CLUSTER_POSTS: BlogPost[] = [
       height: 750,
       caption: "Photo by Timothy Exodus on [Unsplash](https://unsplash.com/photos/P-t_ABQlPxY).",
       href: "https://unsplash.com/photos/P-t_ABQlPxY",
+    },
+  },
+  /* ---------------------------------------------------------------------
+     Web design. Day 5, 30 November 2026. Evidence is Cangaf, a site
+     designed around who it serves, with counts from its /work record.
+     --------------------------------------------------------------------- */
+  {
+    slug: "template-vs-custom-website-design",
+    cluster: WEB_CLUSTER,
+    title: "Template vs custom website design: which does your business need?",
+    metaTitle: "Template vs custom website design for a business",
+    description: "When a website template is the right call, when a custom design pays for itself, and the hidden costs of each. With a worked example and a checklist for choosing.",
+    published: "2026-11-30",
+    modified: "2026-11-30",
+    readTime: "7 min read",
+    lead: "Use a template when the site is small, your offer is simple, and getting online this month matters more than standing out. Choose a custom design when the website has to sell for you: when customers compare you with competitors online, when different customers need different paths, or when the site needs features no template has. Most businesses that outgrow a template do so because the content no longer fits the layout, not because the template looked bad.",
+    sections: [
+      {
+        ...section(
+          "The difference in one paragraph each",
+          "A template is a ready made design, bought or included with a website builder, that you fill with your own words and photos. The layout, the page types and most of the styling were decided by someone who has never met your customers. That is why it is fast and cheap.",
+          "A custom design starts from your business instead. A designer decides which pages exist, what each one has to make a visitor do, and how the site looks, before anything is built. It costs more and takes longer, because those decisions are the work.",
+        ),
+      },
+      {
+        ...section(
+          "How they compare on the things that decide it",
+          "No column wins every row. The right one depends on what the site has to do for the business.",
+        ),
+        table: {
+          caption: "A website template and a custom design compared",
+          headers: ["Question", "Template", "Custom design"],
+          rows: [
+            ["Time to launch", "Days to a few weeks", "Several weeks, depending on size"],
+            ["Upfront cost", "Low", "Higher, because the design is made for you"],
+            ["Looks like competitors", "Often, since many businesses buy the same template", "No"],
+            ["Pages built around your customers", "Only if they fit the template's page types", "Yes, decided first"],
+            ["Speed and Core Web Vitals", "Depends on the template, and many load features you never use", "Built to a target from the start"],
+            ["Accessibility, such as text contrast", "Varies, and colour changes can break it", "Checked as part of the design"],
+            ["Adding a feature later", "Limited to what the template and its plugins allow", "Designed in when needed"],
+            ["Who owns the design", "You licence it; others can buy the same one", "You, once paid for"],
+          ],
+        },
+      },
+      {
+        ...section(
+          "When a template is the right answer",
+          "A template is a sensible start for a new business that needs to be findable and look credible, and whose customers mostly arrive by referral or WhatsApp. Spending heavily on design before you know what customers ask about is often wasted, because the site will change once you do.",
+        ),
+        bullets: [
+          "The site is five pages or fewer: home, services, about, contact, and perhaps a gallery.",
+          "Customers already know you before they visit, so the site confirms rather than persuades.",
+          "You need to be online within weeks, on a small budget.",
+          "You choose a template that is fast and readable, and you change its colours with care.",
+        ],
+      },
+      {
+        ...section(
+          "When a custom design pays for itself",
+          "A custom design earns its cost when the website is where customers decide whether to contact you. That is usually true once people find you through Google or adverts rather than through people they know.",
+        ),
+        bullets: [
+          "Different customers need different paths, such as landlords and taxi drivers looking for the same accountant.",
+          "You compete online with businesses that look alike, and need visitors to remember you.",
+          "The site needs real features: calculators, booking, quotes, a catalogue or payments.",
+          "Speed matters, because a slow page loses visitors on mobile data before it loads.",
+          "Your template's layout no longer fits your content, and every new page is a workaround.",
+        ],
+      },
+      {
+        ...section(
+          "Worked example: Cangaf",
+          "Cangaf is an accountancy practice in Bolton. A template would have given it a home page, a services page and a contact page, and every client would have had to work out for themselves whether the firm was for them. We rebuilt the site around who the practice serves instead.",
+          "It has nine pages by client type, from landlords to taxi drivers, thirteen local area pages, eight working tax calculators, a tax glossary and a library of over three hundred articles. Each client type page speaks to one kind of customer and leads to the contact form. No template has that structure, because it comes from knowing the business, not from a theme shop.",
+        ),
+        image: {
+          src: "/work/cangaf.webp",
+          alt: "The Cangaf accountancy website, with pages for each type of client, rebuilt by Manuel Technologies",
+          width: 1200,
+          height: 750,
+          caption: "Cangaf, rebuilt by Manuel Technologies around the clients it serves. [See the project](/work/cangaf).",
+          href: "/work/cangaf",
+        },
+      },
+      {
+        ...section(
+          "The hidden costs of each",
+          "A template's price is rarely its full cost. Many are built to demo every feature, so they load sliders, animations and scripts the business never uses, and the site is slow on a phone. Google's Core Web Vitals, which measure loading, responsiveness and visual stability, set the bar for a good experience at a Largest Contentful Paint of 2.5 seconds or less. A heavy template can miss that before you add a single photo.",
+          "A custom design's hidden cost is the opposite risk: paying for design that was never tied to a goal. Ask what each page is for and what the visitor should do next. If the designer cannot answer, the design is decoration, and a good template would have done as well.",
+        ),
+      },
+      section(
+        "How to choose",
+        "Start from the job the website has to do. If it only needs to confirm you exist and show how to reach you, a fast, well chosen template is enough. If it has to win customers who are comparing you with others, or needs features a template cannot hold, pay for the design.",
+        "We design custom sites and also tell clients when a template will do. See our [web design service](/build/web-design), or send us your current site and we will say which one your business needs now.",
+      ),
+    ],
+    conclusion: "A template suits a small, simple site that needs to be online quickly and cheaply. A custom design suits a site that has to persuade, serve different customers, or carry real features, and it should be tied to a goal on every page. Whichever you choose, check its speed on a phone and its text contrast before you launch.",
+    faqs: [
+      faq("Is a website template bad for SEO?", "Not by itself. Google ranks pages on their content and experience, not on whether a template was used. A template becomes a problem when it is slow, when its structure does not fit your content, or when it is hard to add the pages people search for."),
+      faq("How much more does a custom website design cost than a template?", "It depends on the number of pages and features. Our published price bands for websites in Ghana are on our pricing page, and a template build sits at the lower end."),
+      faq("Can I start with a template and go custom later?", "Yes, and it is often sensible. Keep your content, your domain and your page addresses, so the move to a custom design does not lose what the old site had earned in search."),
+      faq("Will other businesses have the same template as me?", "Usually. A template is licensed to anyone who buys it, so competitors may use the same layout with different colours."),
+      faq("What should a web designer give me before building?", "A list of pages with the purpose of each, a layout for the key pages on mobile and desktop, and the colours and typefaces with their contrast checked."),
+    ],
+    sources: [SOURCES.webVitals, SOURCES.wcagContrast, SOURCES.rankingSystems],
+    serviceHref: "/build/web-design",
+    heroImage: {
+      src: "/blog/template-vs-custom-website-design.webp",
+      alt: "A woman working on a laptop while checking her phone at a table by a window",
+      width: 1200,
+      height: 750,
+      caption: "Photo by Christina @ wocintechchat.com on [Unsplash](https://unsplash.com/photos/LDap559l-MU). Our own work, Cangaf, is shown further down.",
+      href: "https://unsplash.com/photos/LDap559l-MU",
+    },
+  },
+
+  /* ---------------------------------------------------------------------
+     Technical SEO. Day 5, 30 November 2026. Platform facts from Shopify,
+     WooCommerce and WordPress documentation. Evidence is Impressiful's
+     catalogue; its platform is not named because it is not recorded.
+     --------------------------------------------------------------------- */
+  {
+    slug: "shopify-vs-woocommerce-seo",
+    cluster: "Search and GEO",
+    title: "Shopify vs WooCommerce for SEO: which ranks better?",
+    metaTitle: "Shopify vs WooCommerce for SEO, compared",
+    description: "Neither platform ranks a store by itself. How Shopify and WooCommerce differ on URLs, sitemaps, robots.txt, speed and payments in Ghana, and which suits which store.",
+    published: "2026-11-30",
+    modified: "2026-11-30",
+    readTime: "8 min read",
+    lead: "Neither Shopify nor WooCommerce ranks a store better on its own. Both produce pages Google can crawl and index, and both generate a sitemap. The difference is control. Shopify fixes the shape of your URLs and handles hosting for you. WooCommerce lets you change almost everything, including the parts that can break. For a store selling from Ghana, payments often decide it before SEO does: Shopify Payments is not offered in any African country, while WooCommerce has a Paystack plugin listed on WordPress.org.",
+    sections: [
+      {
+        ...section(
+          "The two platforms in one paragraph each",
+          "Shopify is a hosted store builder. You pay a monthly plan, Shopify runs the servers, and you design the store with a theme. The platform decides much of the technical structure, which removes work and also removes choices.",
+          "WooCommerce is a free, open source plugin that turns a WordPress site into a store. You choose and pay for the hosting, and you can change the URL structure, the theme and the plugins. Its SEO is as good as the setup, which means it can be very good or quietly broken.",
+        ),
+      },
+      {
+        ...section(
+          "How they compare on the things search engines see",
+          "Each row below is checkable in the platform's own documentation, listed in the sources at the end of this article.",
+        ),
+        table: {
+          caption: "Shopify and WooCommerce compared on technical SEO",
+          headers: ["Question", "Shopify", "WooCommerce"],
+          rows: [
+            ["Sitemap", "Generated automatically and updated as products are added", "WordPress generates one at /wp-sitemap.xml since version 5.5, and SEO plugins can replace it"],
+            ["Product and collection URLs", "Fixed paths: /products/ and /collections/", "Product and category bases set in Settings, Permalinks"],
+            ["robots.txt", "Editable only through a robots.txt.liquid theme template", "Editable through WordPress, plugins or the server"],
+            ["Redirects when a URL changes", "Created in the admin; only from URLs that no longer load", "Through a plugin or the server; changing permalinks breaks old links unless redirected"],
+            ["Speed", "Hosting is handled; theme and apps decide the rest", "Depends on your hosting, theme and plugins"],
+            ["Product structured data", "Usually in the theme", "Usually from WooCommerce or an SEO plugin"],
+            ["Built in card payments in Ghana", "Shopify Payments is not available in any African country", "Paystack plugin available on WordPress.org"],
+          ],
+        },
+      },
+      {
+        ...section(
+          "Where Shopify is stronger",
+          "Shopify is hard to break. The sitemap updates itself, the hosting is fast and maintained, and there are no plugin updates that can take the store down overnight. For a store owner without a developer, that reliability is worth more than control.",
+        ),
+        bullets: [
+          "You want to run the store yourself without a developer on call.",
+          "The catalogue is modest, and the fixed /products/ and /collections/ structure suits it.",
+          "You sell mainly outside Ghana, in a country where Shopify Payments is available, or you have a third party gateway that works with Shopify.",
+        ],
+      },
+      {
+        ...section(
+          "Where WooCommerce is stronger",
+          "WooCommerce gives you control of everything Shopify fixes. You can shape URLs around how customers search, edit robots.txt directly, and pair the store with a full WordPress blog. The cost is that someone has to look after hosting, updates and plugins.",
+        ),
+        bullets: [
+          "You need URLs and category structures that match how people search in your market.",
+          "Content matters as much as products: guides, comparisons and a blog that link into categories.",
+          "You need Mobile Money or card payments through a Ghanaian gateway such as Paystack.",
+          "You have a developer, or a care plan, to keep WordPress, WooCommerce and plugins updated and the site fast.",
+        ],
+      },
+      {
+        ...section(
+          "What actually ranks a store",
+          "The platform is the smaller decision. What decides whether a store ranks is the same on both: category pages written for the way people search, product pages with unique descriptions instead of the manufacturer's text, fast pages on a phone, Product structured data so Google can show price and availability, and clean redirects whenever a URL changes.",
+          "Google's Product structured data supports two kinds of result: product snippets, for pages where people cannot buy directly, and merchant listings, for pages where they can. Both platforms can output it, but themes and plugins differ, so check a product page in Google's Rich Results Test before launch.",
+        ),
+      },
+      {
+        ...section(
+          "Worked example: a catalogue of over 1,000 products",
+          "Impressiful sells custom branded merchandise across more than 1,000 configurable products in 21 categories, with pricing in several currencies. At that scale the platform choice matters less than the structure: every category needs a page that can rank on its own, every product needs a single canonical address, and the sitemap must list every product without listing the duplicates that filters and variants create.",
+          "Technical SEO was part of the engagement, and the order matters on either platform: make those decisions before products are loaded, not after launch when Search Console starts reporting duplicates.",
+        ),
+        image: {
+          src: "/work/impressiful-home.webp",
+          alt: "The Impressiful online store, a catalogue of over 1,000 configurable branded products, built by Manuel Technologies",
+          width: 1600,
+          height: 1000,
+          caption: "Impressiful, a catalogue of over 1,000 products in 21 categories, built by Manuel Technologies with technical SEO. [See the project](/work/impressiful).",
+          href: "/work/impressiful",
+        },
+      },
+      section(
+        "How to choose",
+        "If you will run the store alone, sell mostly abroad, and value reliability over control, choose Shopify and spend your effort on category and product content. If you sell in Ghana, need Mobile Money, or want URLs and content shaped around search, choose WooCommerce and budget for someone to keep it fast and updated.",
+        "We audit and fix technical SEO on both. See our [technical SEO service](/grow/technical-seo), or send us your store and we will say what is holding it back.",
+      ),
+    ],
+    conclusion: "Shopify and WooCommerce can both rank well, because what ranks a store is its category pages, product content, speed, structured data and redirects. Shopify trades control for reliability, with fixed URL paths and managed hosting. WooCommerce trades reliability for control, and suits Ghanaian stores that need local payments. Choose on payments and who will maintain it, then do the SEO work either way.",
+    faqs: [
+      faq("Is Shopify or WooCommerce better for SEO?", "Neither is better by itself. Shopify is harder to break but fixes your URL paths. WooCommerce gives full control but depends on your hosting and plugins. The store's content, speed and structure decide rankings on both."),
+      faq("Can I change Shopify's /products/ and /collections/ URLs?", "No. They are fixed Shopify paths. You choose the part after them, the handle, for each product and collection."),
+      faq("Does Shopify work in Ghana?", "You can run a Shopify store from Ghana, but Shopify Payments is not available in any African country, so you need a third party payment provider. Check that your provider supports Shopify and Mobile Money before you choose."),
+      faq("Does WooCommerce create a sitemap?", "WordPress has generated a sitemap at /wp-sitemap.xml since version 5.5, which covers WooCommerce products. SEO plugins often replace it with their own."),
+      faq("Will moving from WooCommerce to Shopify hurt my rankings?", "It can, because your URLs change. Map every old product and category address to its new one and set up redirects before switching, then watch Search Console for errors."),
+    ],
+    sources: [SOURCES.shopifySitemap, SOURCES.shopifyRobots, SOURCES.shopifyRedirects, SOURCES.shopifyPayments, SOURCES.wooPermalinks, SOURCES.wpSitemaps, SOURCES.paystackWoo, SOURCES.productData],
+    serviceHref: "/grow/technical-seo",
+    heroImage: {
+      src: "/blog/shopify-vs-woocommerce-seo.webp",
+      alt: "A shopkeeper seated behind a counter of bracelets, carvings and clothing in a crafts shop",
+      width: 1200,
+      height: 750,
+      caption: "Photo by Payam Moin Afshari on [Unsplash](https://unsplash.com/photos/P1I-0jnT3cE). Our own work, Impressiful, is shown further down.",
+      href: "https://unsplash.com/photos/P1I-0jnT3cE",
     },
   },
 ];

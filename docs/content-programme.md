@@ -32,7 +32,7 @@ Every day, two services get one article each on manueltechnologies.com. Each art
 | 2 ✅ | Website development | WordPress vs Webflow vs a custom build | Social media | Instagram vs TikTok vs LinkedIn for a business in Ghana |
 | 3 ✅ | Custom software | Spreadsheet vs custom software: when to switch | Link building | Guest posts vs digital PR vs directories |
 | 4 ✅ | Systems and integrations | Zapier vs Make vs a custom integration | Content and branding | Logo vs brand identity: what you actually need |
-| 5 | Web design | Template vs custom design | Technical SEO | Shopify vs WooCommerce for SEO |
+| 5 ✅ | Web design | Template vs custom design | Technical SEO | Shopify vs WooCommerce for SEO |
 | 6 | AI agents | ChatGPT vs a custom AI assistant for your business | Analytics | Google Analytics vs Looker Studio vs a custom dashboard |
 | 7 | AI automations | WhatsApp chatbot vs a human: what to automate | GEO | SEO vs GEO: what changes when AI answers first |
 | 8 | On-page SEO | Blog post vs service page: which ranks for what | Programmatic SEO | Programmatic SEO vs hand written pages |
@@ -261,3 +261,53 @@ https://manueltechnologies.com/blog/logo-vs-brand-identity
 
 **WhatsApp Status / Instagram story**
 > Logo or full brand identity: what does your business actually need? manueltechnologies.com/blog/logo-vs-brand-identity
+
+## Social copy, day 5
+
+### Template vs custom website design
+https://manueltechnologies.com/blog/template-vs-custom-website-design
+
+**LinkedIn / Facebook**
+> Template or custom website design?
+>
+> A template suits a small site that needs to be online this month, for customers who already know you.
+> A custom design pays off when the site has to win strangers: people comparing you on Google, different customers needing different pages, or features no template holds.
+>
+> Most businesses outgrow a template because their content stops fitting the layout, not because it looked bad.
+>
+> Full comparison, with a site we rebuilt around the clients it serves:
+> https://manueltechnologies.com/blog/template-vs-custom-website-design
+
+**X**
+> Your competitors may have bought the same website template as you.
+>
+> When a template is enough, and when a custom design pays for itself:
+> https://manueltechnologies.com/blog/template-vs-custom-website-design
+
+**WhatsApp Status / Instagram story**
+> Template or custom website: which does your business need? manueltechnologies.com/blog/template-vs-custom-website-design
+
+### Shopify vs WooCommerce for SEO
+https://manueltechnologies.com/blog/shopify-vs-woocommerce-seo
+
+**LinkedIn / Facebook**
+> Shopify or WooCommerce: which ranks better on Google?
+>
+> Neither, by itself. Both generate a sitemap and both can rank. The difference is control.
+> Shopify fixes your URL paths and runs the hosting for you.
+> WooCommerce lets you change everything, including the parts that can break.
+>
+> For a store selling from Ghana, payments often decide it first: Shopify Payments is not offered in any African country.
+>
+> What actually ranks a store, on either platform:
+> https://manueltechnologies.com/blog/shopify-vs-woocommerce-seo
+
+**X**
+> Shopify vs WooCommerce for SEO: the platform is the smaller decision.
+>
+> Category pages, unique product copy, speed, structured data and redirects decide whether a store ranks.
+>
+> https://manueltechnologies.com/blog/shopify-vs-woocommerce-seo
+
+**WhatsApp Status / Instagram story**
+> Selling online from Ghana? Shopify or WooCommerce, and which one Google prefers. manueltechnologies.com/blog/shopify-vs-woocommerce-seo
