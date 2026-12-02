@@ -74,6 +74,11 @@ const SOURCES = {
   wooPermalinks: { label: "WooCommerce: permalinks", href: "https://woocommerce.com/document/permalinks/" },
   wpSitemaps: { label: "Make WordPress Core: XML sitemaps in WordPress 5.5", href: "https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/" },
   productData: { label: "Google Search Central: Product structured data", href: "https://developers.google.com/search/docs/appearance/structured-data/product" },
+  openaiPrivacy: { label: "OpenAI: business data privacy", href: "https://openai.com/enterprise-privacy/" },
+  openaiGpts: { label: "OpenAI Help Center: creating and editing GPTs", href: "https://help.openai.com/en/articles/8554397-creating-a-gpt" },
+  gaEvents: { label: "Google Analytics Help: about events", href: "https://support.google.com/analytics/answer/9322688" },
+  gaRetention: { label: "Google Analytics Help: data retention", href: "https://support.google.com/analytics/answer/7667196" },
+  lookerSources: { label: "Looker Studio documentation: about data sources", href: "https://docs.cloud.google.com/looker/docs/studio/about-data-sources" },
 };
 
 export const SERVICES_CLUSTER_POSTS: BlogPost[] = [
@@ -1157,6 +1162,231 @@ export const SERVICES_CLUSTER_POSTS: BlogPost[] = [
       height: 750,
       caption: "Photo by Payam Moin Afshari on [Unsplash](https://unsplash.com/photos/P1I-0jnT3cE). Our own work, Impressiful, is shown further down.",
       href: "https://unsplash.com/photos/P1I-0jnT3cE",
+    },
+  },
+  /* ---------------------------------------------------------------------
+     AI agents. Day 6, 2 December 2026. No client AI assistant is on /work,
+     so the evidence is a diagram of how one is scoped, and the post says
+     so rather than implying a delivered project. OpenAI facts from its
+     own help centre and privacy page, checked that day.
+     --------------------------------------------------------------------- */
+  {
+    slug: "chatgpt-vs-custom-ai-assistant",
+    cluster: "AI and automation",
+    title: "ChatGPT vs a custom AI assistant: which does your business need?",
+    metaTitle: "ChatGPT vs a custom AI assistant for a business",
+    description: "When staff using ChatGPT is enough, when a business needs its own AI assistant connected to its systems, and what to check about data before either.",
+    published: "2026-12-02",
+    modified: "2026-12-02",
+    readTime: "8 min read",
+    lead: "Give staff a business ChatGPT plan when the job is drafting, summarising and answering general questions, and a person checks every result before it goes anywhere. Build a custom AI assistant when the answers must come from your own records, when customers will talk to it directly, or when it has to take actions in your systems, such as checking an order or booking an appointment. The deciding question is not which model is smarter. It is whether the assistant needs your data and your systems to be useful.",
+    sections: [
+      {
+        ...section(
+          "The difference in one paragraph each",
+          "ChatGPT is a general assistant. Staff type a question or paste a document, and it drafts, summarises, translates or explains. It knows a great deal in general and nothing about your customers, your stock or your prices unless someone pastes them in. It acts only inside the chat window.",
+          "A custom AI assistant is software built around a model for one job in your business. It reads from your own records, such as a product list, a policy document or an order system, answers within limits you set, and can take specific actions through tools you approve. It lives where the work happens: on your website, in WhatsApp or inside an internal system.",
+        ),
+      },
+      {
+        ...section(
+          "How they compare on the things that decide it",
+          "Neither wins every row. The right one depends on who will use it and what it needs to reach.",
+        ),
+        table: {
+          caption: "ChatGPT and a custom AI assistant compared for a business",
+          headers: ["Question", "ChatGPT (business plan)", "Custom AI assistant"],
+          rows: [
+            ["Ready to use", "Today", "After a build of weeks, not months, for a narrow job"],
+            ["Knows your records", "Only what someone pastes or uploads", "Reads from your systems, kept current"],
+            ["Who uses it", "Your staff", "Staff, customers, or both"],
+            ["Takes actions in your systems", "No", "Yes, through tools you approve and log"],
+            ["Answers limited to your rules", "Only as far as the prompt holds", "Enforced in the software, with a handover to a person"],
+            ["Training on your data", "Not by default on OpenAI business plans and the API", "Depends on the model provider and contract you choose"],
+            ["Cost", "Per user, per month", "Build cost, then hosting and usage"],
+            ["Depends on one vendor's product decisions", "Yes", "Less, because the model can be swapped"],
+          ],
+        },
+      },
+      {
+        ...section(
+          "When ChatGPT is enough",
+          "For most small businesses, the first useful AI is staff using a business plan well. Drafting a quote email, summarising a long supplier contract, turning notes into a proposal or writing product descriptions are all jobs where a person reads the result before it is used. That review is what makes a general assistant safe.",
+        ),
+        bullets: [
+          "Staff are the only users, and a person checks every output.",
+          "The work is writing, summarising, translating or brainstorming.",
+          "No answer depends on live data such as stock levels, prices or order status.",
+          "You use a business plan, not personal accounts, so company data is covered by business terms.",
+        ],
+      },
+      {
+        ...section(
+          "When a custom assistant is worth building",
+          "Build one when the assistant has to be right about your business, not just fluent. That usually means it must look things up and stay inside rules.",
+        ),
+        bullets: [
+          "Customers will use it directly, on your website or WhatsApp, with no person checking each reply.",
+          "Answers must come from your own data: today's prices, stock, policies, or a customer's order.",
+          "It must act: create a booking, log a lead, check a payment, or open a support ticket.",
+          "It handles personal data, and you need to control where that data goes and how long it is kept.",
+          "The same question arrives hundreds of times a month, so a reliable answer saves real staff time.",
+        ],
+      },
+      {
+        ...section(
+          "Custom GPTs: the middle option, and its risk",
+          "OpenAI's custom GPTs let a business workspace give ChatGPT standing instructions, reference files and connections to outside services, which made them a popular halfway house. OpenAI's help centre now says it plans to retire custom GPTs and move creators to plugins, with standard retirement scheduled for 11 December 2026.",
+          "That is the general risk of building on a vendor's product feature rather than on your own software: the vendor decides when it changes. It does not make ChatGPT a bad choice for staff. It does mean anything customer facing, or anything the business depends on, should be built so the model can be changed without rebuilding the assistant.",
+        ),
+      },
+      {
+        ...section(
+          "How we scope a custom assistant",
+          "We do not have a client AI assistant to show on our work page yet, so here is the method instead of a screenshot. Before choosing a model we write down the one job, the records it may read, the actions it may take, the questions it must refuse, and the point where it hands over to a person. Then we test it against real questions, including awkward ones, before anyone outside the business sees it.",
+          "Most assistants that disappoint were given too wide a job. One that answers delivery questions from your order system, and passes everything else to a person, beats one that tries to do everything.",
+        ),
+      },
+      section(
+        "How to choose",
+        "Start with a business ChatGPT plan for staff, and watch which questions they keep pasting the same data into. Those repeated questions are the specification for a custom assistant. If one of them is asked by customers, needs live data, or needs an action in your systems, that is the one to build.",
+        "For workflows that do not need judgement at all, a fixed automation is cheaper still; we compare the two in [AI agent or fixed automation](/blog/ai-agent-or-fixed-automation). Or see our [AI agent development service](/scale/ai-agents) and tell us the question your team answers most often.",
+      ),
+    ],
+    conclusion: "ChatGPT on a business plan suits staff work that a person checks: drafting, summarising and explaining. A custom AI assistant suits jobs that need your own data, face customers, or take actions in your systems, and it should be built so the model can be swapped. Use ChatGPT first, then build the assistant around the questions your team keeps answering.",
+    faqs: [
+      faq("Is it safe to put business data into ChatGPT?", "On OpenAI's business plans and API, OpenAI says it does not train its models on your business data by default. Personal accounts are different, so use a business workspace for company data, and keep sensitive personal data out unless your policy allows it."),
+      faq("Can ChatGPT answer questions about my products and prices?", "Only from what you paste or upload, and only as current as that copy. A custom assistant reads from your systems, so it answers with today's prices and stock."),
+      faq("Are custom GPTs being discontinued?", "OpenAI's help centre says it plans to retire custom GPTs and move creators to plugins, with standard retirement scheduled for 11 December 2026. Check the current help page before building on them."),
+      faq("Can an AI assistant reply to customers on WhatsApp?", "Yes, a custom assistant can, connected through the WhatsApp Business Platform, with limits on what it answers and a handover to a person for anything outside them."),
+      faq("How long does a custom AI assistant take to build?", "For one narrow job with clear data, weeks rather than months. Most of the time goes into defining the job, connecting the data and testing it against real questions."),
+    ],
+    sources: [SOURCES.openaiPrivacy, SOURCES.openaiGpts, SOURCES.whatsappBusiness],
+    serviceHref: "/scale/ai-agents",
+    heroImage: {
+      src: "/blog/chatgpt-vs-custom-ai-assistant.webp",
+      alt: "Two colleagues looking at a laptop screen together",
+      width: 1200,
+      height: 750,
+      caption: "Photo by Ninthgrid on [Unsplash](https://unsplash.com/photos/KljeL88lgkk).",
+      href: "https://unsplash.com/photos/KljeL88lgkk",
+    },
+  },
+
+  /* ---------------------------------------------------------------------
+     Analytics. Day 6, 2 December 2026. Evidence is our own measurement,
+     as set up in src/lib/track.ts, and MPOS's reports, from lib/mpos.ts.
+     --------------------------------------------------------------------- */
+  {
+    slug: "google-analytics-vs-looker-studio-vs-custom-dashboard",
+    cluster: "Proof and planning",
+    title: "Google Analytics vs Looker Studio vs a custom dashboard",
+    metaTitle: "Google Analytics vs Looker Studio vs a custom dashboard",
+    description: "What Google Analytics, Looker Studio and a custom dashboard each answer, when a business needs each one, and how to set up the first two properly before paying for the third.",
+    published: "2026-12-02",
+    modified: "2026-12-02",
+    readTime: "8 min read",
+    lead: "Google Analytics measures what people do on your website. Looker Studio puts that data, and data from other sources such as Google Ads and Sheets, into one report someone can read. A custom dashboard is worth building when the numbers that matter live in your own systems, such as sales, stock or bookings, and need combining with live data and permissions no report tool handles well. Most businesses should set up the first two properly before paying for the third.",
+    sections: [
+      {
+        ...section(
+          "The three in one paragraph each",
+          "Google Analytics records events on your website or app: a page view, a click, a form sent. You choose which events matter most and mark them as key events, so you can see how many people complete them and which channels brought those people.",
+          "Looker Studio is Google's reporting tool. It connects to data sources, including Google Analytics, Google Ads and Google Sheets through Google's own connectors, and to many others through partner connectors, some of which charge. You build a report once and share a link that stays up to date.",
+          "A custom dashboard is software built for your business. It reads from your own database or systems, such as a till, a booking system or an accounts package, calculates the figures the way your business defines them, and shows each person only what their role allows.",
+        ),
+      },
+      {
+        ...section(
+          "How they compare on the things that decide it",
+          "Each tool answers a different question. The mistake is expecting one to answer all three.",
+        ),
+        table: {
+          caption: "Google Analytics, Looker Studio and a custom dashboard compared",
+          headers: ["Question", "Google Analytics", "Looker Studio", "Custom dashboard"],
+          rows: [
+            ["Answers", "What visitors do on the website", "How several sources look side by side", "How the business is doing, from its own records"],
+            ["Data from your till, stock or bookings", "No", "Only if exported to a supported source", "Yes, read directly"],
+            ["Setup effort", "Tag the site and define key events", "Connect sources and build the report", "A build project"],
+            ["Who sees what", "Property level access", "Shared by link or account", "Per role, down to single figures"],
+            ["How long detailed data is kept", "Explorations limited by retention: 2 or 14 months on standard properties", "As long as the source keeps it", "As long as you decide"],
+            ["Cost", "Free for standard properties", "Google's connectors are free; some partner connectors charge", "Build cost, then hosting"],
+          ],
+        },
+      },
+      {
+        ...section(
+          "When Google Analytics is enough",
+          "If the question is where enquiries come from and which pages bring them, Google Analytics answers it, once it is set up to measure enquiries rather than just visits. Most accounts we look at count page views and nothing else.",
+        ),
+        bullets: [
+          "Define the actions that matter, such as a form sent, a WhatsApp tap or a call tap, and mark them as key events.",
+          "Use Google's recommended event names where one fits, because they unlock built in reports.",
+          "Set data retention to 14 months rather than 2, so explorations can compare a full year.",
+          "Look at it weekly, with one question: which pages and channels produced enquiries.",
+        ],
+      },
+      {
+        ...section(
+          "When to add Looker Studio",
+          "Add Looker Studio when the answer needs more than one source, or when someone who will never open Google Analytics needs to see the numbers. A single page showing enquiries by channel, ad spend from Google Ads and cost per enquiry is often the most useful report a small business has.",
+        ),
+        bullets: [
+          "The owner or a manager wants a one page view without learning Google Analytics.",
+          "You need website data next to ad spend, or next to a sheet of sales.",
+          "The same report is rebuilt by hand every month in a spreadsheet.",
+        ],
+      },
+      {
+        ...section(
+          "When a custom dashboard pays off",
+          "Build one when the figures that run the business are in your own systems and nobody can see them without exporting and pasting. A report tool can display data; it cannot fix data that lives in five places with five definitions of a sale.",
+        ),
+        bullets: [
+          "Sales, stock, bookings or payments live in your own systems, and someone reconciles them by hand.",
+          "Different people must see different figures: a branch manager their branch, the owner everything.",
+          "The numbers need to be current within minutes, not tomorrow.",
+          "You need calculations the business defines, such as tax owed this month or commission per staff member.",
+        ],
+      },
+      {
+        ...section(
+          "Worked example: what we measure, and what MPOS shows",
+          "On this website, every enquiry action is sent to Google Analytics as its own event: a form sent, a newsletter sign up, a call tap and a WhatsApp tap. Each blog post's WhatsApp button records the post it came from, so we can see which articles bring conversations, not just readers. That is Google Analytics set up to answer a business question, at no cost.",
+          "MPOS, our point of sale system, is the other end of the scale. Its owner reports are a custom dashboard: only the owner sees the reports and the money, branches are compared side by side, and VAT, NHIL and GETFund are worked out with a monthly breakdown for returns. None of that could come from Google Analytics, because the data is the business's own sales, not website visits.",
+        ),
+        image: {
+          src: "/work/manuelpos.webp",
+          alt: "MPOS, the point of sale, bookings and stock system with owner reports, built and run by Manuel Technologies",
+          width: 1200,
+          height: 750,
+          caption: "MPOS, our own point of sale system, where reports are built in and visible only to the owner. [See the project](/work/manuelpos).",
+          href: "/work/manuelpos",
+        },
+      },
+      section(
+        "How to choose",
+        "Set up Google Analytics to measure enquiries first, because it is free and most businesses are not using it properly. Add a Looker Studio report when someone needs the numbers without the tool, or when ad spend and sales need to sit next to website data. Build a custom dashboard when the figures that run the business are in your own systems and reconciling them by hand is costing time or causing arguments.",
+        "See our [business insights and analytics service](/scale/analytics), or tell us the one number you wish you could see every morning, and we will say which of the three gets you there.",
+      ),
+    ],
+    conclusion: "Google Analytics measures your website, Looker Studio combines sources into a readable report, and a custom dashboard shows the business from its own records, with live data and per role access. Set up Google Analytics around enquiries first, add Looker Studio when the report needs more sources or a wider audience, and build a dashboard when your own systems hold the numbers that matter.",
+    faqs: [
+      faq("Is Looker Studio the same as Google Analytics?", "No. Google Analytics collects and reports website and app data. Looker Studio is a reporting tool that can display Google Analytics data alongside other sources such as Google Ads and Google Sheets."),
+      faq("How long does Google Analytics keep data?", "On standard properties you can set user and event data retention to 2 or 14 months. Retention affects explorations and funnel reports, not standard aggregated reports. Set it to 14 months so you can compare a full year."),
+      faq("What should a small business track in Google Analytics?", "The actions that lead to business: form sends, WhatsApp taps, call taps and purchases, marked as key events, plus which pages and channels produced them."),
+      faq("Is Looker Studio free?", "Its Google connectors, such as Google Analytics, Google Ads and Google Sheets, are free to use. Some partner connectors charge, so check before relying on one."),
+      faq("When is a custom dashboard worth the cost?", "When the important numbers live in your own systems, someone reconciles them by hand, different people need different views, or the figures must be current within minutes."),
+    ],
+    sources: [SOURCES.gaEvents, SOURCES.gaRetention, SOURCES.lookerSources, SOURCES.mpos],
+    serviceHref: "/scale/analytics",
+    heroImage: {
+      src: "/blog/google-analytics-vs-looker-studio-vs-custom-dashboard.webp",
+      alt: "A team meeting around a table with laptops in an office meeting room",
+      width: 1200,
+      height: 750,
+      caption: "Photo by Christina @ wocintechchat.com on [Unsplash](https://unsplash.com/photos/rg1y72eKw6o). Our own work, MPOS, is shown further down.",
+      href: "https://unsplash.com/photos/rg1y72eKw6o",
     },
   },
 ];

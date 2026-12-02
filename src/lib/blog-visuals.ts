@@ -242,6 +242,34 @@ export const POST_VISUALS: Record<string, PostVisual> = {
     },
   },
 
+  "chatgpt-vs-custom-ai-assistant": {
+    after: "How we scope a custom assistant",
+    diagram: {
+      title: "How we scope a custom AI assistant",
+      caption: "Decided in this order, before a model is chosen. The narrower the first step, the more reliable the assistant.",
+      steps: [
+        { label: "One job", detail: "The single question or task it handles, such as delivery status or booking a visit." },
+        { label: "What it may read", detail: "The records it can look up, kept current from your systems." },
+        { label: "What it may do", detail: "Approved actions only, each validated and logged." },
+        { label: "Where it stops", detail: "Questions it refuses, and the handover to a person." },
+        { label: "Tested on real questions", detail: "Including awkward ones, before any customer sees it." },
+      ],
+    },
+  },
+
+  "google-analytics-vs-looker-studio-vs-custom-dashboard": {
+    after: "When to add Looker Studio",
+    diagram: {
+      title: "Which tool answers which question",
+      caption: "Each step adds a source the previous one cannot reach. Most businesses should get the first right before paying for the third.",
+      steps: [
+        { label: "Google Analytics", detail: "What visitors do on the website, and which pages and channels bring enquiries." },
+        { label: "Looker Studio", detail: "Website data beside ad spend and sheets, in one report anyone can open." },
+        { label: "Custom dashboard", detail: "Sales, stock and bookings from your own systems, live, with access by role." },
+      ],
+    },
+  },
+
   "secure-accessible-website-build-checklist": {
     after: "Ship a maintainable system",
     diagram: {

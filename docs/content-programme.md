@@ -33,7 +33,7 @@ Every day, two services get one article each on manueltechnologies.com. Each art
 | 3 ✅ | Custom software | Spreadsheet vs custom software: when to switch | Link building | Guest posts vs digital PR vs directories |
 | 4 ✅ | Systems and integrations | Zapier vs Make vs a custom integration | Content and branding | Logo vs brand identity: what you actually need |
 | 5 ✅ | Web design | Template vs custom design | Technical SEO | Shopify vs WooCommerce for SEO |
-| 6 | AI agents | ChatGPT vs a custom AI assistant for your business | Analytics | Google Analytics vs Looker Studio vs a custom dashboard |
+| 6 ✅ | AI agents | ChatGPT vs a custom AI assistant for your business | Analytics | Google Analytics vs Looker Studio vs a custom dashboard |
 | 7 | AI automations | WhatsApp chatbot vs a human: what to automate | GEO | SEO vs GEO: what changes when AI answers first |
 | 8 | On-page SEO | Blog post vs service page: which ranks for what | Programmatic SEO | Programmatic SEO vs hand written pages |
 
@@ -311,3 +311,52 @@ https://manueltechnologies.com/blog/shopify-vs-woocommerce-seo
 
 **WhatsApp Status / Instagram story**
 > Selling online from Ghana? Shopify or WooCommerce, and which one Google prefers. manueltechnologies.com/blog/shopify-vs-woocommerce-seo
+
+## Social copy, day 6
+
+### ChatGPT vs a custom AI assistant
+https://manueltechnologies.com/blog/chatgpt-vs-custom-ai-assistant
+
+**LinkedIn / Facebook**
+> ChatGPT or your own AI assistant?
+>
+> ChatGPT on a business plan is enough when staff draft, summarise and explain, and a person checks every result.
+> A custom assistant is worth building when customers use it directly, when answers must come from your own prices, stock or orders, or when it has to act: book, log a lead, check a payment.
+>
+> One more reason to own it: OpenAI says it is retiring custom GPTs, with standard retirement scheduled for 11 December 2026. Anything your business depends on should not depend on one vendor's feature.
+>
+> Full comparison:
+> https://manueltechnologies.com/blog/chatgpt-vs-custom-ai-assistant
+
+**X**
+> The questions your team keeps pasting into ChatGPT are the specification for your own AI assistant.
+>
+> When ChatGPT is enough, and when to build:
+> https://manueltechnologies.com/blog/chatgpt-vs-custom-ai-assistant
+
+**WhatsApp Status / Instagram story**
+> ChatGPT or your own AI assistant: which does your business need? manueltechnologies.com/blog/chatgpt-vs-custom-ai-assistant
+
+### Google Analytics vs Looker Studio vs a custom dashboard
+https://manueltechnologies.com/blog/google-analytics-vs-looker-studio-vs-custom-dashboard
+
+**LinkedIn / Facebook**
+> Google Analytics, Looker Studio or a custom dashboard?
+>
+> Google Analytics tells you what visitors do on your website.
+> Looker Studio puts that beside ad spend and sales sheets in one report anyone can open.
+> A custom dashboard shows the business from its own records: sales, stock and bookings, live, with each person seeing only their part.
+>
+> Most businesses should get the first one right before paying for the third. Start by measuring enquiries, not visits.
+>
+> Full comparison, with how we measure our own site:
+> https://manueltechnologies.com/blog/google-analytics-vs-looker-studio-vs-custom-dashboard
+
+**X**
+> Google Analytics keeps detailed exploration data for only 2 months unless you change one setting to 14.
+>
+> That and when you actually need a custom dashboard:
+> https://manueltechnologies.com/blog/google-analytics-vs-looker-studio-vs-custom-dashboard
+
+**WhatsApp Status / Instagram story**
+> Google Analytics, Looker Studio or a custom dashboard? Which one your business needs. manueltechnologies.com/blog/google-analytics-vs-looker-studio-vs-custom-dashboard
