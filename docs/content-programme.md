@@ -34,7 +34,7 @@ Every day, two services get one article each on manueltechnologies.com. Each art
 | 4 ✅ | Systems and integrations | Zapier vs Make vs a custom integration | Content and branding | Logo vs brand identity: what you actually need |
 | 5 ✅ | Web design | Template vs custom design | Technical SEO | Shopify vs WooCommerce for SEO |
 | 6 ✅ | AI agents | ChatGPT vs a custom AI assistant for your business | Analytics | Google Analytics vs Looker Studio vs a custom dashboard |
-| 7 | AI automations | WhatsApp chatbot vs a human: what to automate | GEO | SEO vs GEO: what changes when AI answers first |
+| 7 ✅ | AI automations | WhatsApp chatbot vs a human: what to automate | GEO | SEO vs GEO: what changes when AI answers first |
 | 8 | On-page SEO | Blog post vs service page: which ranks for what | Programmatic SEO | Programmatic SEO vs hand written pages |
 
 Cycle 2 repeats the services with the cost and "best for" formats, such as "How much does a mobile app cost in Ghana?"
@@ -360,3 +360,51 @@ https://manueltechnologies.com/blog/google-analytics-vs-looker-studio-vs-custom-
 
 **WhatsApp Status / Instagram story**
 > Google Analytics, Looker Studio or a custom dashboard? Which one your business needs. manueltechnologies.com/blog/google-analytics-vs-looker-studio-vs-custom-dashboard
+
+## Social copy, day 7
+
+### WhatsApp chatbot vs a human
+https://manueltechnologies.com/blog/whatsapp-chatbot-vs-human
+
+**LinkedIn / Facebook**
+> Should a chatbot answer your WhatsApp?
+>
+> Some of it. Automate the messages with one right answer: opening hours, listed prices, delivery fees, order status, bookings.
+> Keep a person on the ones that decide a sale: negotiation, custom orders, complaints.
+>
+> And WhatsApp's own policy requires a clear way to reach a human. A bot with no way out is not just bad service, it breaks the rules.
+>
+> Message by message, which to automate:
+> https://manueltechnologies.com/blog/whatsapp-chatbot-vs-human
+
+**X**
+> Count a week of your WhatsApp chats before buying a chatbot.
+>
+> Questions with one right answer: automate. Decisions and complaints: a person.
+>
+> https://manueltechnologies.com/blog/whatsapp-chatbot-vs-human
+
+**WhatsApp Status / Instagram story**
+> Chatbot or a person on your WhatsApp? Which messages to automate. manueltechnologies.com/blog/whatsapp-chatbot-vs-human
+
+### SEO vs GEO
+https://manueltechnologies.com/blog/seo-vs-geo
+
+**LinkedIn / Facebook**
+> SEO vs GEO: what changes when AI answers first?
+>
+> Less than you are being sold. Google says its AI Overviews run on its core Search systems, need no special files or markup, and that it ignores llms.txt.
+>
+> What GEO does add: letting AI search crawlers in (OpenAI says sites that block OAI-SearchBot are not shown in ChatGPT search answers), telling engines about new pages fast, and writing pages that answer the question plainly enough to be quoted.
+>
+> What Google, OpenAI and the llms.txt proposal actually say, and the setup we run:
+> https://manueltechnologies.com/blog/seo-vs-geo
+
+**X**
+> Google says it ignores llms.txt.
+>
+> GEO is SEO extended to AI answers, not a replacement for it:
+> https://manueltechnologies.com/blog/seo-vs-geo
+
+**WhatsApp Status / Instagram story**
+> SEO or GEO: what actually changes when AI answers first? manueltechnologies.com/blog/seo-vs-geo

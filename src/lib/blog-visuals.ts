@@ -270,6 +270,35 @@ export const POST_VISUALS: Record<string, PostVisual> = {
     },
   },
 
+  "whatsapp-chatbot-vs-human": {
+    after: "A good handover is most of the work",
+    diagram: {
+      title: "How a WhatsApp message is routed",
+      caption: "The bot takes what has one right answer and gathers details for the rest. Every route ends with a person available, as Meta's policy requires.",
+      steps: [
+        { label: "Message arrives", detail: "The 24 hour customer service window opens or resets." },
+        { label: "One right answer?", detail: "Hours, listed prices, order status or a booking: the bot replies from your own data." },
+        { label: "Needs a decision?", detail: "The bot collects the details, then hands over with everything written down." },
+        { label: "Upset or asks for a person?", detail: "Straight to a person, no scripted replies first." },
+        { label: "Logged", detail: "Every handover recorded, so you can see what to automate next." },
+      ],
+    },
+  },
+
+  "seo-vs-geo": {
+    after: "Worked example: what we run on our own site",
+    diagram: {
+      title: "How a page reaches search results and AI answers",
+      caption: "The setup on this site. The first three steps serve both SEO and GEO; only the last is specific to AI tools.",
+      steps: [
+        { label: "Published and in the sitemap", detail: "Every new article is listed automatically." },
+        { label: "Engines notified", detail: "IndexNow for Bing and its partners on the day; Search Console for Google." },
+        { label: "Crawlers allowed", detail: "robots.txt lets search and AI crawlers read the page." },
+        { label: "Written to be quoted", detail: "The answer first, named options compared, sources linked." },
+      ],
+    },
+  },
+
   "secure-accessible-website-build-checklist": {
     after: "Ship a maintainable system",
     diagram: {

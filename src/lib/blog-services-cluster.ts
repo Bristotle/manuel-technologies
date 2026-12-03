@@ -79,6 +79,12 @@ const SOURCES = {
   gaEvents: { label: "Google Analytics Help: about events", href: "https://support.google.com/analytics/answer/9322688" },
   gaRetention: { label: "Google Analytics Help: data retention", href: "https://support.google.com/analytics/answer/7667196" },
   lookerSources: { label: "Looker Studio documentation: about data sources", href: "https://docs.cloud.google.com/looker/docs/studio/about-data-sources" },
+  waPricing: { label: "Meta for Developers: WhatsApp Business Platform pricing", href: "https://developers.facebook.com/docs/whatsapp/pricing" },
+  waPolicy: { label: "WhatsApp Business Messaging Policy", href: "https://whatsappbusiness.com/policy/" },
+  googleAiFeatures: { label: "Google Search Central: AI features and your website", href: "https://developers.google.com/search/docs/appearance/ai-features" },
+  openaiBots: { label: "OpenAI: overview of OpenAI crawlers", href: "https://developers.openai.com/api/docs/bots" },
+  indexnow: { label: "IndexNow: frequently asked questions", href: "https://www.indexnow.org/faq" },
+  llmsTxt: { label: "llms.txt: the proposal", href: "https://llmstxt.org/" },
 };
 
 export const SERVICES_CLUSTER_POSTS: BlogPost[] = [
@@ -1387,6 +1393,198 @@ export const SERVICES_CLUSTER_POSTS: BlogPost[] = [
       height: 750,
       caption: "Photo by Christina @ wocintechchat.com on [Unsplash](https://unsplash.com/photos/rg1y72eKw6o). Our own work, MPOS, is shown further down.",
       href: "https://unsplash.com/photos/rg1y72eKw6o",
+    },
+  },
+  /* ---------------------------------------------------------------------
+     AI automations. Day 7, 3 December 2026. Complements
+     whatsapp-business-automation-ghana, which covers the app and the
+     platform; this one decides message by message. Rules from Meta's
+     pricing documentation and the WhatsApp Business Messaging Policy.
+     --------------------------------------------------------------------- */
+  {
+    slug: "whatsapp-chatbot-vs-human",
+    cluster: "AI and automation",
+    title: "WhatsApp chatbot vs a human: what should your business automate?",
+    metaTitle: "WhatsApp chatbot vs a human: what to automate",
+    description: "Which WhatsApp messages a chatbot should answer, which need a person, and how to hand over between them. Message by message, with the rules Meta sets.",
+    published: "2026-12-03",
+    modified: "2026-12-03",
+    readTime: "7 min read",
+    lead: "Automate the WhatsApp messages that have one correct answer: opening hours, prices from a list, order status, delivery areas, booking a slot. Keep a person on the ones that decide a sale or a relationship: negotiating, complaints, custom orders, and anyone who is upset. The best setups do both. The bot answers the routine questions instantly, collects the details, and hands the chat to a person with everything already written down.",
+    sections: [
+      {
+        ...section(
+          "The question is per message, not per business",
+          "Businesses usually ask whether to get a chatbot. The better question is which messages it should handle. A clothing shop's WhatsApp might be half \"do you have this in size 12\" and \"how much is delivery to Kumasi\", which have one right answer each, and half customers deciding whether to trust a seller they have never met. The first half is where a bot saves hours. The second half is where it loses sales.",
+          "Count a week of your own chats before deciding anything. Sort them into questions with one right answer, questions that need a decision, and people who are unhappy. The split tells you how much a bot can take.",
+        ),
+      },
+      {
+        ...section(
+          "Message by message: bot or person",
+          "This is the split we start clients from. Your own week of chats will move some rows.",
+        ),
+        table: {
+          caption: "Which WhatsApp messages to automate and which to keep with a person",
+          headers: ["Message", "Who should answer", "Why"],
+          rows: [
+            ["Opening hours, location, directions", "Bot", "One right answer, asked constantly"],
+            ["Price of a listed item, delivery fee by area", "Bot", "Answered from your list, so always current"],
+            ["Where is my order?", "Bot, if it can read your orders", "Only useful if it looks up the real status"],
+            ["Booking or rescheduling a slot", "Bot", "Reads real availability and confirms instantly"],
+            ["Collecting details for a quote", "Bot, then a person", "The bot gathers what you need; a person prices it"],
+            ["Discounts and negotiation", "Person", "A judgement about the customer and the margin"],
+            ["Custom or unusual orders", "Person", "No list holds the answer"],
+            ["Complaints and refunds", "Person", "An upset customer handled by a bot usually gets angrier"],
+          ],
+        },
+      },
+      {
+        ...section(
+          "The rules Meta sets",
+          "Automation beyond the free WhatsApp Business app runs on the WhatsApp Business Platform, and two rules shape any bot built on it. First, when a customer messages you, a 24 hour customer service window opens, and it resets each time they message again. Inside it, a bot or a person can reply freely. Outside it, the business can only send pre approved message templates, to customers who have opted in.",
+          "Second, the WhatsApp Business Messaging Policy says you may use automation inside the 24 hour window, but you must also offer a prompt, clear and direct way to reach a person: a transfer to a human agent in the chat, a phone number, an email address, a support form, a web page or a shop to visit. A bot with no way out is not just bad service; it breaks the policy.",
+          "Meta also charges for some messages, and its pricing changes, so check the current pricing page before you estimate costs. We cover the free app, the platform and the 24 hour rule in more detail in [automating WhatsApp enquiries for a business in Ghana](/blog/whatsapp-business-automation-ghana).",
+        ),
+      },
+      {
+        ...section(
+          "A good handover is most of the work",
+          "The moment a bot passes a chat to a person decides whether the customer feels helped or bounced. Done badly, the customer repeats everything. Done well, the person sees the customer's name, what they asked, the item, the area, and what the bot already said, and picks up mid sentence.",
+        ),
+        bullets: [
+          "Hand over on request: any message asking for a person goes to a person.",
+          "Hand over on sentiment: complaints, refunds and angry messages skip the bot's answers.",
+          "Hand over on value: large or custom orders go to whoever closes sales.",
+          "Tell the customer when a person will reply, and keep to it, especially outside working hours.",
+          "Log every handover, so you can see which questions the bot should learn to answer next.",
+        ],
+      },
+      {
+        ...section(
+          "Worked example: how WhatsApp works in our own products",
+          "Every article on this website ends with a WhatsApp button that opens a chat with a message already written, naming the article the reader came from. The first line we see tells us what the person was reading, so the reply starts from their question rather than \"how can I help\". The tap is also recorded in our analytics, so we know which articles start conversations. Nothing about the reply is automated, because these are sales conversations.",
+          "MPOS, our point of sale system, takes the other side. Every business on it gets its own page, at an address like yourname.mpos.bz, where customers see the menu or services and send their order or booking on WhatsApp. The routine part, a correct order with the right items and prices, arrives already structured, and the person at the business only has to confirm it.",
+        ),
+      },
+      section(
+        "How to start",
+        "Count a week of chats. Automate the three questions you answer most that have one right answer, add a clear route to a person, and log every handover. After a month, the handover log tells you what to automate next, and what never should be.",
+        "See our [AI automations service](/scale/ai-automations), or send us a typical week of WhatsApp questions and we will tell you which ones a bot can take.",
+      ),
+    ],
+    conclusion: "A WhatsApp chatbot should answer the messages with one right answer, such as hours, listed prices, order status and bookings, and collect details for everything else. A person should handle negotiation, custom orders and complaints. Meta's policy requires a clear route to a person, and a good handover, with the details already gathered, is what makes the whole setup feel like service.",
+    faqs: [
+      faq("Can a WhatsApp chatbot reply to customers automatically?", "Yes, through the WhatsApp Business Platform, inside the 24 hour customer service window that opens when a customer messages you. Outside that window, only approved message templates can be sent, to customers who have opted in."),
+      faq("Does WhatsApp require a way to reach a human?", "Yes. The WhatsApp Business Messaging Policy requires prompt, clear and direct escalation paths, such as a transfer to a human agent in the chat, a phone number, an email address or a support form."),
+      faq("Can the free WhatsApp Business app run a chatbot?", "It offers greeting messages, away messages and quick replies, which cover some routine questions. A chatbot that reads your orders or bookings, or answers in full conversations, needs the WhatsApp Business Platform."),
+      faq("Should a chatbot handle complaints?", "No. It should recognise a complaint and pass it straight to a person with the details attached. Upset customers handled by a bot usually become more upset."),
+      faq("What should I automate first on WhatsApp?", "The three questions you answer most often that have one right answer, usually opening hours, prices from a list and delivery fees, plus collecting the details a person needs to quote."),
+    ],
+    sources: [SOURCES.waPricing, SOURCES.waPolicy, SOURCES.whatsappBusiness, SOURCES.mpos],
+    serviceHref: "/scale/ai-automations",
+    heroImage: {
+      src: "/blog/whatsapp-chatbot-vs-human.webp",
+      alt: "A smiling young woman holding her phone, in black and white",
+      width: 1200,
+      height: 750,
+      caption: "Photo by Hassan Kibwana on [Unsplash](https://unsplash.com/photos/pkrVTwflG-E).",
+      href: "https://unsplash.com/photos/pkrVTwflG-E",
+    },
+  },
+
+  /* ---------------------------------------------------------------------
+     GEO. Day 7, 3 December 2026. Complements technical-foundations-for-geo.
+     Google's own page says it ignores llms.txt; we publish one anyway for
+     other engines, and the post says both. Our robots.txt and llms.txt
+     are the evidence, as they are on the live site.
+     --------------------------------------------------------------------- */
+  {
+    slug: "seo-vs-geo",
+    cluster: "Search and GEO",
+    title: "SEO vs GEO: what changes when AI answers first?",
+    metaTitle: "SEO vs GEO: what changes when AI answers first",
+    description: "What generative engine optimisation adds to SEO, what it does not, and what Google, OpenAI and the llms.txt proposal actually say. With the setup we run on our own site.",
+    published: "2026-12-03",
+    modified: "2026-12-03",
+    readTime: "8 min read",
+    lead: "GEO, generative engine optimisation, is mostly SEO done properly. Google says its AI Overviews and AI Mode are built on its core Search systems, need no special files or markup, and draw on pages that are indexed and eligible for a snippet. What GEO adds is attention to the other engines, such as ChatGPT search and Perplexity: letting their crawlers in, and writing pages that answer a question so clearly that an AI can quote them. If someone sells you GEO as a replacement for SEO, they are selling the wrong thing.",
+    sections: [
+      {
+        ...section(
+          "The difference in one paragraph each",
+          "SEO, search engine optimisation, is the work of getting pages found, understood and ranked by search engines: crawlable pages, useful content, a fast site, and links from elsewhere. The reward is a position in a list of results that someone clicks.",
+          "GEO is the work of getting your business named and cited when an AI tool answers the question directly, in Google's AI Overviews, ChatGPT, Perplexity or Gemini. The reward is a mention or a source link inside the answer, often read by someone who never sees a list of results.",
+        ),
+      },
+      {
+        ...section(
+          "What changes and what does not",
+          "Most of the work is shared. The table separates the shared foundation from what is specific to AI answers.",
+        ),
+        table: {
+          caption: "SEO and GEO compared: shared foundations and what GEO adds",
+          headers: ["Area", "SEO", "GEO"],
+          rows: [
+            ["Crawlable, indexable pages", "Required", "Required: Google's AI features use pages indexed and eligible for a snippet"],
+            ["Original, accurate, current content", "Ranks better", "The same: Google advises a unique point of view, such as first hand experience"],
+            ["Special AI files or markup for Google", "Not applicable", "Not needed: Google says it ignores llms.txt and needs no special schema"],
+            ["Other crawlers", "Mostly Googlebot and Bingbot", "Also OAI-SearchBot for ChatGPT search, and other AI crawlers, allowed in robots.txt"],
+            ["What success looks like", "Rankings and clicks", "Being named or linked inside the answer"],
+            ["Where to measure", "Search Console performance", "Search Console's generative AI reports, plus referrals from AI tools in analytics"],
+          ],
+        },
+      },
+      {
+        ...section(
+          "What Google says, plainly",
+          "Google's guidance on AI features is unusually direct. To be eligible for AI Overviews and AI Mode, a page must be indexed and eligible to show in Search with a snippet. Google says you do not need new machine readable files, AI text files, markup or Markdown; that it ignores llms.txt files; that there is no special schema for generative AI search; and that there is no need to break content into tiny pieces.",
+          "It also warns that creating many pages mainly to manipulate rankings or AI responses violates its scaled content abuse policy. So the advice for Google is the advice for good SEO: original, accurate, well organised pages, on a technically sound site.",
+        ),
+      },
+      {
+        ...section(
+          "What GEO adds beyond Google",
+          "Other AI tools find pages their own way, and that is where GEO does real work.",
+        ),
+        bullets: [
+          "Let the right crawlers in. OpenAI says sites that opt out of OAI-SearchBot are not shown in ChatGPT search answers. Blocking GPTBot, its training crawler, is a separate choice.",
+          "Tell engines about new pages quickly. IndexNow notifies participating engines, including Bing, Yandex, Naver and Seznam, and a submission to one is shared with all of them. Google does not take part.",
+          "Answer the question in the first paragraph. AI answers quote sources that state the answer plainly, with the reasoning after it.",
+          "Use comparisons and numbers. Tables, named options and checkable facts are easier to cite than adjectives.",
+          "Be consistent about who you are. The same name, location, services and contact details everywhere, so an AI does not confuse you with someone else.",
+        ],
+      },
+      {
+        ...section(
+          "Worked example: what we run on our own site",
+          "Our robots.txt allows all crawlers, and names GPTBot, ClaudeBot, Google-Extended, PerplexityBot and Applebot-Extended explicitly, so AI tools can read and cite the site. Every new article is submitted through IndexNow the day it is published, and the sitemap lists it automatically.",
+          "We also publish an llms.txt file, generated from the same data as our navigation and blog, so it lists every service, project and article the moment it exists. Google says it ignores llms.txt, and the file is a proposal rather than an agreed standard, so we treat it as a low cost courtesy to other AI tools, not as a ranking lever. The work that matters is the articles themselves: each one opens with the answer, compares named options, and links the vendor's own documentation, like this one.",
+        ),
+      },
+      section(
+        "How to approach it",
+        "Fix the SEO foundation first: pages that are crawlable, indexed, fast, and written to answer real questions. Then check robots.txt lets in the AI crawlers you want, submit new pages through IndexNow for Bing and its partners, and rewrite your key pages so the first paragraph answers the question. Measure AI referrals in analytics and Search Console's generative AI reports, and ignore anyone promising a guaranteed AI citation.",
+        "For the technical checklist, see [technical foundations for GEO](/blog/technical-foundations-for-geo). Or see our [GEO service](/grow/geo), and we will check whether AI tools can read and cite your site today.",
+      ),
+    ],
+    conclusion: "GEO is not a replacement for SEO; it is SEO extended to AI answers. For Google, the requirements are the same as for Search, and Google says it needs no special files or markup and ignores llms.txt. Beyond Google, GEO means letting AI search crawlers in, notifying engines of new pages, and writing pages that answer the question plainly enough to be quoted.",
+    faqs: [
+      faq("What is the difference between SEO and GEO?", "SEO gets pages ranked in search results. GEO gets a business named or cited inside AI answers, such as Google's AI Overviews, ChatGPT and Perplexity. GEO builds on SEO rather than replacing it."),
+      faq("Do I need llms.txt for Google AI Overviews?", "No. Google says you do not need AI text files or special markup, and that it ignores llms.txt. Other AI tools may read it, so it can be a low cost addition, not a requirement."),
+      faq("How do I appear in ChatGPT search?", "Allow OpenAI's OAI-SearchBot in robots.txt. OpenAI says sites that opt out of OAI-SearchBot are not shown in ChatGPT search answers. Then make sure your pages answer questions clearly and are indexed."),
+      faq("Does blocking GPTBot remove me from ChatGPT?", "Not from ChatGPT search. GPTBot is OpenAI's training crawler, and blocking it signals your content should not be used for training. OAI-SearchBot, the search crawler, is controlled separately."),
+      faq("Can anyone guarantee my business appears in AI answers?", "No. Google says meeting its eligibility conditions does not guarantee inclusion, and no other AI tool promises it either. Treat guarantees as a warning sign."),
+    ],
+    sources: [SOURCES.googleAiFeatures, SOURCES.openaiBots, SOURCES.indexnow, SOURCES.llmsTxt, SOURCES.spamPolicies],
+    serviceHref: "/grow/geo",
+    heroImage: {
+      src: "/blog/seo-vs-geo.webp",
+      alt: "A man seated on a couch reading a website on his phone",
+      width: 1200,
+      height: 750,
+      caption: "Photo by The Jopwell Collection on [Unsplash](https://unsplash.com/photos/S-zlwDH6pSI).",
+      href: "https://unsplash.com/photos/S-zlwDH6pSI",
     },
   },
 ];
