@@ -85,6 +85,8 @@ const SOURCES = {
   openaiBots: { label: "OpenAI: overview of OpenAI crawlers", href: "https://developers.openai.com/api/docs/bots" },
   indexnow: { label: "IndexNow: frequently asked questions", href: "https://www.indexnow.org/faq" },
   llmsTxt: { label: "llms.txt: the proposal", href: "https://llmstxt.org/" },
+  linksCrawlable: { label: "Google Search Central: link best practices", href: "https://developers.google.com/search/docs/crawling-indexing/links-crawlable" },
+  helpfulContent: { label: "Google Search Central: creating helpful, reliable, people-first content", href: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
 };
 
 export const SERVICES_CLUSTER_POSTS: BlogPost[] = [
@@ -1585,6 +1587,208 @@ export const SERVICES_CLUSTER_POSTS: BlogPost[] = [
       height: 750,
       caption: "Photo by The Jopwell Collection on [Unsplash](https://unsplash.com/photos/S-zlwDH6pSI).",
       href: "https://unsplash.com/photos/S-zlwDH6pSI",
+    },
+  },
+  /* ---------------------------------------------------------------------
+     On-page SEO. Day 8, 4 December 2026. Evidence is Accountants for
+     Charities, five service pages and over fifty guides, counts from its
+     /work record, plus how this blog feeds our own service pages.
+     --------------------------------------------------------------------- */
+  {
+    slug: "blog-post-vs-service-page",
+    cluster: "Search and GEO",
+    title: "Blog post vs service page: which ranks for what?",
+    metaTitle: "Blog post vs service page: which ranks for what",
+    description: "Why a service page ranks for buying searches and a blog post for questions, what happens when the two compete, and how to link them so each helps the other rank.",
+    published: "2026-12-04",
+    modified: "2026-12-04",
+    readTime: "7 min read",
+    lead: "A service page should rank for searches from people ready to buy, such as \"website design company in Accra\" or \"charity accountant\". A blog post should rank for the questions people ask before they are ready, such as \"how much does a website cost\" or \"do charities need audited accounts\". Each needs its own search to target. When a post and a service page chase the same search, they compete and usually both do worse. The fix is to give each its job, then link the posts to the service page so the questions lead to the sale.",
+    sections: [
+      {
+        ...section(
+          "The job of each, in one paragraph",
+          "A service page answers one question: can this business do this for me, and how do I start? It names the service, who it is for, what it includes, what it costs or how pricing works, proof that it has been done, and a clear next step. It ranks for searches that name the service, because that is what the page is about.",
+          "A blog post answers a question the buyer has on the way to that decision. It explains, compares or estimates, and it earns trust before anyone is ready to talk. It ranks for the question, and at its end it points to the service page for readers who now want it done.",
+        ),
+      },
+      {
+        ...section(
+          "Which page for which search",
+          "Read the search the way the person typed it. The words tell you what stage they are at, and which page should answer.",
+        ),
+        table: {
+          caption: "Which searches a service page should target and which a blog post should target",
+          headers: ["Search", "What the person wants", "Page that should rank"],
+          rows: [
+            ["web design company Accra", "A business to hire", "Service page"],
+            ["how much does a website cost in Ghana", "A price range before talking to anyone", "Blog post, linking to the service page"],
+            ["charity accountant", "Someone to do the accounts", "Service page"],
+            ["do small charities need an audit", "An answer to a rule", "Blog post"],
+            ["WordPress vs Webflow", "Help choosing", "Blog post"],
+            ["Shopify SEO agency", "Someone to fix their store", "Service page"],
+          ],
+        },
+      },
+      {
+        ...section(
+          "When a post and a service page compete",
+          "The common mistake is writing a blog post titled \"Why your business needs web design\" alongside a web design service page. Both are about the same thing, aimed at the same search, and the search engine has to guess which one you mean. Often it switches between them, and neither holds a position.",
+          "The fix is not to delete the post but to change its job. Point it at a question the service page does not answer, such as a comparison or a cost, and link it to the service page with words that describe the service. If the post truly duplicates the page, merge the useful parts into the service page and redirect the post's address to it.",
+        ),
+      },
+      {
+        ...section(
+          "How to link them",
+          "Google says every page you care about should have a link from at least one other page on your site, and that anchor text should be descriptive and make sense on its own. That is the mechanism that lets posts help a service page rank: each post that answers a related question links to the service page with words that name the service.",
+        ),
+        bullets: [
+          "Each post links to one service page, in context, with descriptive words such as \"our web design service\", not \"click here\".",
+          "Each service page links to the two or three posts that answer its buyers' most common questions.",
+          "Posts link to each other where one question leads to the next.",
+          "Links are ordinary links in the text, which Google can crawl, not buttons built in script.",
+        ],
+      },
+      {
+        ...section(
+          "Worked example: Accountants for Charities",
+          "Accountants for Charities is built on exactly this split. Five service pages, from SORP accounts to Gift Aid claims, target what trustees search when they need the work done. Over fifty guides answer the questions trustees search before that, and point back to the service that solves them, with a free review route for trustees who are not sure yet.",
+          "This blog works the same way for our own services. Every article in this series answers one decision, such as WordPress against Webflow, and ends by linking the one service page it relates to, so a reader who has the answer has a next step.",
+        ),
+        image: {
+          src: "/work/accountants-for-charities.webp",
+          alt: "The Accountants for Charities website, with service pages for charity accounts and a library of guides for trustees, built by Manuel Technologies",
+          width: 1200,
+          height: 750,
+          caption: "Accountants for Charities, built by Manuel Technologies: five service pages and over fifty guides that lead to them. [See the project](/work/accountants-for-charities).",
+          href: "/work/accountants-for-charities",
+        },
+      },
+      section(
+        "How to apply it to your site",
+        "List your services and give each one page that targets the search that names it. Then list the questions customers ask before buying, and write one post per question, each linking to its service page. Check Search Console for searches where two of your pages appear in turn, and give one of them a different job.",
+        "For how to write the posts themselves, see our [SEO writing guide](/blog/seo-writing-guide). Or see our [on-page SEO service](/grow/on-page-seo), and we will map which of your pages should rank for what.",
+      ),
+    ],
+    conclusion: "A service page ranks for searches from people ready to buy; a blog post ranks for the questions they ask first. Give each page its own search, link every post to its service page with descriptive words, and when two pages compete for one search, change one page's job or merge them. Done that way, the posts bring readers and the service page turns them into enquiries.",
+    faqs: [
+      faq("Can a blog post rank better than a service page?", "For question searches, yes, and it should. For searches that name a service, a well built service page should rank, because that is what the searcher wants. If a post outranks your service page for a buying search, the service page is usually too thin."),
+      faq("What is keyword cannibalisation?", "It is when two pages on the same site target the same search, so the search engine has to choose between them and often neither ranks well. The fix is to give each page a different job, or to merge them and redirect one."),
+      faq("How long should a service page be?", "Long enough to answer what a buyer needs: what the service is, who it is for, what is included, how pricing works, proof, and how to start. Length is not the target; missing answers are the problem."),
+      faq("Should every blog post link to a service page?", "Every post should link to the one service it relates to, in context, with descriptive words. A post with no related service may still be worth writing, but it should be the exception."),
+      faq("How many blog posts does a service page need?", "There is no fixed number. Start with the questions customers ask most often before buying, one post each, and add more as new questions come up in sales conversations."),
+    ],
+    sources: [SOURCES.linksCrawlable, SOURCES.howSearchWorks, SOURCES.helpfulContent],
+    serviceHref: "/grow/on-page-seo",
+    heroImage: {
+      src: "/blog/blog-post-vs-service-page.webp",
+      alt: "A woman writing notes in a notebook at a desk beside her laptop",
+      width: 1200,
+      height: 750,
+      caption: "Photo by Vitaly Gariev on [Unsplash](https://unsplash.com/photos/Ad2TAPEhliE). Our own work, Accountants for Charities, is shown further down.",
+      href: "https://unsplash.com/photos/Ad2TAPEhliE",
+    },
+  },
+
+  /* ---------------------------------------------------------------------
+     Programmatic SEO. Day 8, 4 December 2026. Complements
+     programmatic-seo-without-thin-content (the how to); this one decides
+     when. Evidence is Dementia In Home, counts from its /work record.
+     --------------------------------------------------------------------- */
+  {
+    slug: "programmatic-seo-vs-hand-written-pages",
+    cluster: "Search and GEO",
+    title: "Programmatic SEO vs hand written pages: when to use each",
+    metaTitle: "Programmatic SEO vs hand written pages",
+    description: "When generating pages from data beats writing them, when it gets a site penalised, and the test we apply before generating a single page. With a site of over 1,000 generated pages.",
+    published: "2026-12-04",
+    modified: "2026-12-04",
+    readTime: "8 min read",
+    lead: "Generate pages from data when you have many genuinely different things to describe, each with its own facts, such as prices by city, products by specification or services by location, and people search for each one. Write pages by hand when the value is judgement, explanation or persuasion, which no template produces. Google does not object to automation itself. It objects to pages made mainly to manipulate rankings, however they are made, so the test is whether each generated page tells the reader something the others do not.",
+    sections: [
+      {
+        ...section(
+          "The difference in one paragraph each",
+          "Programmatic SEO means building one page template and filling it from a dataset, so a single build produces hundreds or thousands of pages. Each page targets a search such as \"dementia care cost in Tampa\" or \"freight from Dubai to Accra\", and its content comes from the data for that row.",
+          "Hand written pages are written one at a time by someone who knows the subject. They cost more per page, but each can explain, compare, argue and answer follow up questions, which is what most service pages and articles need.",
+        ),
+      },
+      {
+        ...section(
+          "How they compare on the things that decide it",
+          "Neither wins every row. The decision turns on whether you have real data that differs from page to page.",
+        ),
+        table: {
+          caption: "Programmatic pages and hand written pages compared",
+          headers: ["Question", "Programmatic pages", "Hand written pages"],
+          rows: [
+            ["Cost per page", "Low once the template and data exist", "High, every page is written"],
+            ["Number of pages", "Hundreds or thousands", "Tens"],
+            ["What makes each page different", "The data: prices, specifications, locations", "The writing: explanation and judgement"],
+            ["Searches it suits", "Many similar searches with different specifics", "Questions, comparisons and decisions"],
+            ["Main risk", "Near identical pages that Google treats as scaled content or doorways", "Too few pages to cover what people search"],
+            ["Keeping it current", "Update the data, every page updates", "Edit each page"],
+          ],
+        },
+      },
+      {
+        ...section(
+          "Where programmatic goes wrong",
+          "Google's spam policies name the two failures. Scaled content abuse is generating many pages mainly to manipulate rankings, and Google says this applies however the content is made. Doorway abuse includes pages aimed at specific cities or regions that funnel users to one page. A set of \"web design in [town]\" pages with the town name swapped and nothing else changed is both.",
+          "Google's guidance on helpful content asks the same question from the other side: does the content provide original information, and are you using extensive automation to produce content on many topics? A generated page passes when its data is the original information.",
+        ),
+      },
+      {
+        ...section(
+          "The test before generating a page",
+          "Our own rule is that a programmatic page must carry at least three sentences that are unique to it, and that it differs from its neighbours in data, never in adjectives. If the dataset cannot fill a page that way, the page is not generated.",
+        ),
+        bullets: [
+          "Real searches exist for each page, checked before building, not assumed.",
+          "Each row of data has facts a reader would want: a price, a time, a rule, an availability.",
+          "Two neighbouring pages, read side by side, tell the reader different things.",
+          "Rows with missing data are held back rather than published half empty.",
+          "The pages link to each other and to a hand written page that explains the subject.",
+        ],
+      },
+      {
+        ...section(
+          "Worked example: Dementia In Home",
+          "Dementia In Home is a national caregiver matching service in the United States, built on Next.js. It has over a thousand programmatic pages across twenty cities, and each page carries real local pricing. A family searching for care costs in one city gets that city's figures, not a national paragraph with the city name swapped in.",
+          "That is what makes it programmatic SEO rather than doorway pages: the data differs, so the pages differ. The site was built so the same template can cover more cities without a rebuild, as long as each new city comes with its own data.",
+        ),
+        image: {
+          src: "/work/dementia-in-home.webp",
+          alt: "The Dementia In Home website, a caregiver matching service with local pricing pages across twenty US cities, built by Manuel Technologies",
+          width: 1200,
+          height: 750,
+          caption: "Dementia In Home, built by Manuel Technologies: over 1,000 programmatic pages, each with real local pricing. [See the project](/work/dementia-in-home).",
+          href: "/work/dementia-in-home",
+        },
+      },
+      section(
+        "How to choose",
+        "Use programmatic pages when you have a dataset in which every row is genuinely different and people search for each row. Use hand written pages for your services, your explanations and your comparisons. Most strong sites use both: generated pages for the specifics, hand written pages for the reasoning, linked together.",
+        "For how to build generated pages that stay useful, see [programmatic SEO that does not create thin content](/blog/programmatic-seo-without-thin-content). Or see our [programmatic SEO service](/grow/programmatic-seo), and tell us what data you have.",
+      ),
+    ],
+    conclusion: "Programmatic SEO suits many similar searches where each page has its own real data, such as prices by city or products by specification. Hand written pages suit explanation, comparison and persuasion. Google objects to pages made mainly to manipulate rankings however they are produced, so generate a page only when its data tells the reader something its neighbours do not.",
+    faqs: [
+      faq("Is programmatic SEO against Google's rules?", "No. Google's spam policies target pages made mainly to manipulate rankings, however they are created. Generated pages with genuinely different, useful data for each search are within the rules; near identical pages with a swapped place name are not."),
+      faq("What is a doorway page?", "Google describes doorway abuse as pages created to rank for specific, similar searches, including pages targeted at different cities or regions that funnel users to one page."),
+      faq("How many programmatic pages should I create?", "As many as you have genuinely different data for, and real searches to match. Hold back any page whose data is missing or the same as its neighbours."),
+      faq("Can AI write programmatic pages?", "It can help, but Google's scaled content policy applies however content is made. The value has to come from the data each page carries, not from reworded text."),
+      faq("Do programmatic pages need hand written content too?", "Usually a short hand written introduction per template helps, and the set should link to a hand written page that explains the subject in depth."),
+    ],
+    sources: [SOURCES.spamPolicies, SOURCES.helpfulContent, SOURCES.linksCrawlable],
+    serviceHref: "/grow/programmatic-seo",
+    heroImage: {
+      src: "/blog/programmatic-seo-vs-hand-written-pages.webp",
+      alt: "A developer writing code on a laptop, seen from over his shoulder",
+      width: 1200,
+      height: 750,
+      caption: "Photo by Ibrahim Yusuf on [Unsplash](https://unsplash.com/photos/vWJtYRfE_rw), taken in Nairobi. Our own work, Dementia In Home, is shown further down.",
+      href: "https://unsplash.com/photos/vWJtYRfE_rw",
     },
   },
 ];

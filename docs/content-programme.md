@@ -35,7 +35,7 @@ Every day, two services get one article each on manueltechnologies.com. Each art
 | 5 ✅ | Web design | Template vs custom design | Technical SEO | Shopify vs WooCommerce for SEO |
 | 6 ✅ | AI agents | ChatGPT vs a custom AI assistant for your business | Analytics | Google Analytics vs Looker Studio vs a custom dashboard |
 | 7 ✅ | AI automations | WhatsApp chatbot vs a human: what to automate | GEO | SEO vs GEO: what changes when AI answers first |
-| 8 | On-page SEO | Blog post vs service page: which ranks for what | Programmatic SEO | Programmatic SEO vs hand written pages |
+| 8 ✅ | On-page SEO | Blog post vs service page: which ranks for what | Programmatic SEO | Programmatic SEO vs hand written pages |
 
 Cycle 2 repeats the services with the cost and "best for" formats, such as "How much does a mobile app cost in Ghana?"
 
@@ -408,3 +408,50 @@ https://manueltechnologies.com/blog/seo-vs-geo
 
 **WhatsApp Status / Instagram story**
 > SEO or GEO: what actually changes when AI answers first? manueltechnologies.com/blog/seo-vs-geo
+
+## Social copy, day 8
+
+### Blog post vs service page
+https://manueltechnologies.com/blog/blog-post-vs-service-page
+
+**LinkedIn / Facebook**
+> Should your blog post or your service page rank?
+>
+> Both, for different searches.
+> "Web design company Accra" is someone ready to hire: that is the service page's job.
+> "How much does a website cost in Ghana" is someone not ready yet: that is a blog post, linking to the service page.
+>
+> When a post and a service page chase the same search, they compete and both usually do worse.
+>
+> Which page for which search, and how to link them:
+> https://manueltechnologies.com/blog/blog-post-vs-service-page
+
+**X**
+> Your blog post and your service page might be competing for the same Google search.
+>
+> Give each its own job:
+> https://manueltechnologies.com/blog/blog-post-vs-service-page
+
+**WhatsApp Status / Instagram story**
+> Blog post or service page: which should rank for what? manueltechnologies.com/blog/blog-post-vs-service-page
+
+### Programmatic SEO vs hand written pages
+https://manueltechnologies.com/blog/programmatic-seo-vs-hand-written-pages
+
+**LinkedIn / Facebook**
+> 1,000 pages from one template, or 20 written by hand?
+>
+> Generate pages when every one has its own real data: prices by city, products by specification. Write by hand when the value is explanation and judgement.
+>
+> Google's spam policies do not object to automation. They object to pages made mainly to rank, however they are made. Town name swapped, nothing else changed: that is a doorway page.
+>
+> Our test before generating a page, and a site with over 1,000 that pass it:
+> https://manueltechnologies.com/blog/programmatic-seo-vs-hand-written-pages
+
+**X**
+> Programmatic SEO is not the problem. Swapping a town name and changing nothing else is.
+>
+> https://manueltechnologies.com/blog/programmatic-seo-vs-hand-written-pages
+
+**WhatsApp Status / Instagram story**
+> Programmatic SEO or hand written pages: when to use each. manueltechnologies.com/blog/programmatic-seo-vs-hand-written-pages

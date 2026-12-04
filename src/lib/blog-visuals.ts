@@ -299,6 +299,34 @@ export const POST_VISUALS: Record<string, PostVisual> = {
     },
   },
 
+  "blog-post-vs-service-page": {
+    after: "How to link them",
+    diagram: {
+      title: "How posts feed a service page",
+      caption: "Each page targets its own search. The links carry readers, and relevance, from the questions to the service.",
+      steps: [
+        { label: "A question is searched", detail: "\"How much does a website cost in Ghana?\" finds a blog post." },
+        { label: "The post answers it", detail: "A plain answer first, then the detail, with no sales pitch." },
+        { label: "A descriptive link", detail: "In context, naming the service, such as \"our website development service\"." },
+        { label: "The service page converts", detail: "It ranks for the buying search and turns readers into enquiries." },
+      ],
+    },
+  },
+
+  "programmatic-seo-vs-hand-written-pages": {
+    after: "The test before generating a page",
+    diagram: {
+      title: "Generate the page, or not",
+      caption: "Applied to every row of data before a page is built. A row that fails any step is held back.",
+      steps: [
+        { label: "Is it searched?", detail: "Real demand for this specific page, checked, not assumed." },
+        { label: "Does the data differ?", detail: "Its own price, time, rule or availability, not a swapped place name." },
+        { label: "Three unique sentences", detail: "At least three that appear on no other page in the set." },
+        { label: "Linked in", detail: "To its neighbours and to a hand written page on the subject." },
+      ],
+    },
+  },
+
   "secure-accessible-website-build-checklist": {
     after: "Ship a maintainable system",
     diagram: {
